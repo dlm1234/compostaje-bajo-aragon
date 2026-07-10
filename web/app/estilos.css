@@ -1,0 +1,1394 @@
+/*Inicio de index PLANTILLA*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f2d6b3;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+/*Cabecera PLANTILLA*/
+
+header {
+    padding: 1%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 20%;
+    background-color: #b45924;
+    color: #fff;
+    display: flex;
+    margin: 0;
+}
+nav a:not(:last-child) {
+    border-right: 2px solid black;
+}
+
+nav a:hover {
+    background-color: #a64153;
+}
+
+ul {
+    list-style: none;
+}
+
+#logocomarca {
+    width: 30%;
+}
+
+#logocompost {
+    margin-left: 45%;
+}
+
+/*Boton ir a la pagina anterior*/
+.linea-verde {
+    width: 50%;
+    height: 0.5px;
+    background-color: #acaf1a;
+    margin-bottom: -5px; 
+    color: inherit;
+}
+
+.botones {
+    background-color: #acaf1a;
+    margin: 10px;
+    padding: 8px ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.botonusuario {
+    text-decoration: none;
+    color: white;
+    text-align: right;
+    align-self: flex-end;
+}
+.botonatras {
+    text-decoration: none;
+    color: white;
+    text-align: left;
+}
+
+/*Plantilla administracion_ generales */
+
+#administracion_general table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#administracion_general th, #administracion_general td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #000000;
+}
+#administracion_general form {
+  margin-bottom: 20px;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+#administracion_general label {
+  font-weight: bold;
+}
+
+#administracion_general input[type="text"] {
+  width: 50%;
+  padding: 8px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  background-color: #f7ebdf;
+}
+
+#administracion_general input[type="submit"] {
+  background-color: #aa3e51;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+#administracion_general input[type="submit"]:hover {
+  background-color: #5c3c22;
+}
+#administracion_general a {
+  text-decoration: none; 
+  padding: 5px 10px; 
+  border-radius: 5px; 
+}
+
+#formulario-general {
+  margin: 20px;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+#formulario-general label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+#formulario-general input[type="text"] {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#formulario-general input[type="submit"] {
+  background-color: #aa3e51;;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+#formulario-general input[type="submit"]:hover {
+  background-color: #aa3e51;
+  
+}
+
+
+
+
+/* !!!!!APARTIR DE AQUI estilos para los html especificos!!!!! */
+
+ /* Estilo específico para la página opciones.html */
+
+.opciones-fila {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px; 
+}
+
+.opciones-imagen-con-texto {
+    position: relative;
+    margin: 60px; 
+}
+
+.opciones-imagen-con-texto img {
+    display: block;
+    max-width: 70%; 
+    height: auto;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+    margin-left: 15%;
+}
+
+.opciones-texto-sobre-imagen {
+    bottom: 10px;
+    left: 0;
+    width: 70%;
+    padding: 25px;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    text-align: center;
+    margin-left: 15%; 
+}
+        /* Estilos para el botón */
+ .boton-ver-mapa {
+ display: inline-block;
+ background-color: #aa3e51;;
+ color: white;
+ padding: 15px 40px; 
+ text-align: center;
+ text-decoration: none;
+ font-size: 16px;
+ border-radius: 5px;
+ cursor: pointer;
+ transition: background-color 0.3s ease;
+ margin-bottom: 5%;
+}
+
+ /* Estilos para el botón al pasar el mouse */
+ .boton-ver-mapa:hover {
+ background-color: #aa3e51;;
+ }
+  /* Espacio en la parte inferior */
+  .espacio-inferior {
+    margin-bottom: 20px;
+}
+
+/* Estilos para dispositivos móviles opciones.html */
+
+@media screen and (max-width: 768px) {
+    .opciones-imagen-con-texto {
+        margin: 20px; 
+        text-align: center; 
+    }
+
+    .opciones-imagen-con-texto img {
+        max-width: 80%;
+    }
+
+    .opciones-texto-sobre-imagen {
+        position: static; 
+        margin-top: 10px; 
+        border-radius: 0; 
+        background-color: rgba(0, 0, 0, 0.8); 
+        padding: 10px; 
+        text-decoration: underline; 
+        text-decoration-color: black; 
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+   
+    }
+}
+
+
+form input[type="image"] {
+    max-width: 450px; 
+    height: auto;
+    padding: 10px;
+}
+@media screen and (max-width: 600px) {
+    form input[type="image"] {
+        width: 100%; 
+    }
+}
+
+/*Estilo específico para la página ubicacion.html*/
+
+ /* Estilos generales */
+ body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+/* Estilos específicos para la página de ubicación */
+body.ubicacion #map {
+    width: 100vw;
+    height: 90vh; /* Ajustado para dejar espacio al selector */
+}
+
+body.ubicacion #selectorPueblo {
+    width: 100%;
+    height: 10vh;
+    font-size: large;
+}
+
+/*Estilo específico para la página editar_composicion.php NO FUNCIONA*/
+
+.editar_compos .todo {
+    margin: 0 auto;
+    border-radius: 5px;
+    box-shadow: 0 0 50px rgba(0, 0, 0, 0.1);
+    margin: 30px auto;
+    padding: 8px;
+    width: 80%;
+}
+
+.editar_compos form {
+    margin-bottom: 20px;
+}
+
+.editar_compos .tablas {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.editar_compos .tablas select, .tablas input[type="submit"] {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.editar_compos .tablas input[type="submit"] {
+    background-color: #aa3e51;
+    color: white;
+    cursor: pointer;
+}
+
+/*Estilos Miguel de busqueda, introduccir, magnitudes, incidencias */
+
+/* Estilo específico para la página busqueda.php */
+
+
+.busqueda form {
+    margin: 20px auto;
+    padding: 2%;
+    border-radius: 10px;
+    box-shadow: 0 0 50px rgba(0, 0, 0, 0.1);
+    background-color: #f2d6b3;
+}
+
+.busqueda input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 16px;
+    box-sizing: border-box;
+}
+
+.busqueda select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 16px;
+    box-sizing: border-box;
+    background-color: white;
+}
+
+.busqueda button {
+    background-color: #aa3e51;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+}
+
+
+
+
+
+/* Estilo específico para la página introducir.php */
+
+
+.introducir {
+    display: inline-flex;
+}
+
+.introducir form {
+    max-width: 50%;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 50px rgba(0, 0, 0, 0.1);
+    background-color: #f2d6b3;
+    margin-left: 25%;
+}
+
+.introducir label {
+    margin-bottom: 8px;
+}
+
+#automaticoManual {
+    padding: 5px;
+    display: flex; 
+    align-items: center;
+}
+
+.introducir input, .introducir select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 16px;
+    box-sizing: border-box;
+}
+
+.introducir input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+.introducir .section-title {
+    background-color: #aa3e51;
+    color: white;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+.introducir .incidencia-checkbox {
+    flex: 0 0 50%;
+    margin-bottom: 8px;
+}
+
+.introducir .submit-button {
+    background-color: #aa3e51;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+}
+
+
+.checkbox-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between; /* Alinear los contenedores a lo largo de la fila */
+    gap: 10px;
+    padding: 30px;
+    font-size: 32px;
+    width: 100%;
+}
+
+.checkbox-group {
+    flex: 0 0 calc(25% - 20px); /* Calcula el ancho de cada contenedor */
+    text-align: center;
+    position: relative;
+}
+.checkbox-container {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.checkbox-group {
+    flex: 0 0 calc(33.33% - 20px); /* Ajusta el ancho de cada grupo de checkbox */
+    margin-right: 10px; /* Espacio entre los grupos */
+    margin-bottom: 20px; /* Espacio entre las filas */
+}
+
+/* Estilos adicionales para que se vean mejor */
+.checkbox-group:last-child {
+    margin-right: 0; /* Elimina el margen derecho del último grupo */
+}
+
+.checkbox-content {
+    text-align: center;
+}
+
+.checkbox-custom {
+    position: relative;
+    width: 100%;
+    height: 150px; /* Altura de los contenedores */
+    cursor: pointer;
+    transition: background-color 0.3s;
+    box-shadow: 0 0 2px rgba(0, 0, 0, 0.1);
+}
+
+.checkbox-custom:hover {
+    background-color: #009688;
+}
+
+.checkbox-custom img {
+    display: block;
+    max-width: 70%;
+    height: auto;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+    margin-left: 15%;
+}
+
+.checkbox-content {
+    position: relative;
+}
+
+.checkbox-label {
+    bottom: 0;
+    left: 100px;
+    width: 70%;
+    padding: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    font-size: 20px;
+    display: inline-block;
+}
+
+@media screen and (max-width: 768px) {
+    .checkbox-group {
+        flex: 0 0 calc(50% - 20px); /* Mantener el tamaño de la columna en dispositivos móviles */
+        text-align: center;
+    }
+
+    .checkbox-custom img {
+        max-width: 80%;
+    }
+
+    .checkbox-label {
+        margin-top: 10px;
+        background-color: rgba(0, 0, 0, 0.8);
+        padding: 10px;
+        text-decoration: underline;
+        text-decoration-color: black;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+    }
+
+    .checkbox-content {
+        position: relative;
+    }
+
+    .checkbox-label {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+    }
+}
+
+/* Checkbox para desaparecer el botón en administracion.php */
+.checkbox1 {
+    display: none;
+}
+
+/*Estilo específico para la página incidencias.php*/
+
+
+.incidencias {
+    display: inline-flex;
+}
+
+.incidencias form {
+    max-width: 50%;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 50px rgba(0, 0, 0, 0.1);
+    background-color: #f2d6b3;
+    margin-left: 25%;
+}
+
+.introducir label {
+    margin-bottom: 8px;
+}
+
+#automaticoManual {
+    padding: 5px;
+    display: flex; 
+    align-items: center;
+}
+
+.incidencias input, .incidencias select {
+    width: 75%;
+    padding: 8px;
+    margin-bottom: 16px;
+    box-sizing: border-box;
+}
+
+.incidencias input[type="checkbox"] {
+    width: 5%;
+}
+
+.incidencias .section-title {
+    background-color: #aa3e51;
+    color: white;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+.incidencias .incidencia-checkbox {
+    flex: 0 0 50%;
+    margin-bottom: 8px;
+}
+
+.incidencias .submit-button {
+    background-color: #aa3e51;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+}
+
+/*Estilo específico para la página acciones.php*/
+
+
+.acciones {
+    display: inline-flex;
+}
+
+.acciones form {
+    max-width: 50%;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 50px rgba(0, 0, 0, 0.1);
+    background-color: #f2d6b3;
+    margin-left: 25%;
+}
+
+.acciones label {
+    margin-bottom: 8px;
+}
+
+#automaticoManual {
+    padding: 5px;
+    display: flex; 
+    align-items: center;
+}
+
+.acciones input, .acciones select {
+    width: 75%;
+    padding: 8px;
+    margin-bottom: 16px;
+    box-sizing: border-box;
+}
+
+.acciones input[type="checkbox"] {
+    width: 5%;
+}
+
+.acciones .section-title {
+    background-color: #aa3e51;
+    color: white;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+.acciones .incidencia-checkbox {
+    flex: 0 0 50%;
+    margin-bottom: 8px;
+}
+
+.acciones .submit-button {
+    background-color: #aa3e51;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+}
+
+
+/*ESTILOS DE ADMINISTRACCIONES A PARTIR DE AQUI NO AÑADIR NADA QUE NO SEA ADMINISTRACCION*/
+
+
+
+/*Estilo específico para la página adm_usuario.php*/
+.adm_usuario main {
+    padding: 20px;
+}
+
+.adm_usuario h1, .adm_usuario h2 {
+    color: #333;
+}
+
+.adm_usuario label {
+    font-weight: bold;
+}
+
+.adm_usuario input[type="text"],
+.adm_usuario input[type="email"],
+.adm_usuario input[type="password"],
+.adm_usuario select {
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 250px;
+}
+
+.adm_usuario button[type="submit"],
+.adm_usuario input[type="submit"] {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #d9534f;
+    color: #fff;
+    cursor: pointer;
+}
+
+.adm_usuario button[type="submit"]:hover,
+.adm_usuario input[type="submit"]:hover {
+    background-color: #555;
+}
+
+.adm_usuario li {
+    margin-bottom: 10px;
+}
+
+.adm_usuario .delete-link,
+.adm_usuario .edit-link {
+    padding: 8px 15px;
+    border-radius: 5px;
+    background-color: #d9534f;
+    color: white;
+    text-decoration: none;
+}
+
+.adm_usuario .delete-link:hover,
+.adm_usuario .edit-link:hover {
+    background-color: #c9302c;
+}
+
+.adm_usuario .agregar-button {
+    background-color: #d9534f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.adm_usuario .agregar-button:hover {
+    background-color: #d9534f;
+}
+
+/* Estilos para la tabla */
+.adm_usuario table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.adm_usuario th, .adm_usuario td {
+    border: 1px solid #f2d6b3;
+    padding: 10px;
+    text-align: left;
+}
+
+/*Estilo específico para la página editar_usuario.php*/
+.editar_usuario h1 {
+    color: #333;
+}
+
+.editar_usuario label {
+    font-weight: bold;
+}
+
+.editar_usuario input[type="text"],
+.editar_usuario input[type="email"],
+.editar_usuario select {
+    padding: 8px;
+    margin-right: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 250px;
+}
+
+.editar_usuario button[type="submit"] {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #d9534f;
+    color: #fff;
+    cursor: pointer;
+    display: block;
+    margin-top: 10px;
+}
+
+.editar_usuario button[type="submit"]:hover {
+    background-color: #555;
+}
+
+.editar_usuario .error {
+    color: red;
+}
+
+/*Estilo específico para la página adm_accion.php*/
+.adm_accion main {
+    padding: 20px;
+}
+
+.adm_accion h1 {
+    color: #333;
+}
+
+.adm_accion form {
+    margin-bottom: 20px;
+}
+
+.adm_accion label {
+    font-weight: bold;
+}
+
+.adm_accion input[type="text"] {
+    padding: 8px;
+    margin-right: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 250px;
+}
+
+.adm_accion button[type="submit"] {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #333;
+    color: #fff;
+    cursor: pointer;
+}
+
+.adm_accion button[type="submit"]:hover {
+    background-color: #555;
+}
+
+.adm_accion ul {
+    list-style: none;
+    padding: 0;
+}
+
+.adm_accion li {
+    margin-bottom: 10px;
+}
+
+.adm_accion form button[type="submit"] {
+    padding: 5px 10px;
+    background-color: #d9534f;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.adm_accion form button[type="submit"]:hover {
+    background-color: #c9302c;
+}
+/*Estilo específico para la página adm_area.php*/
+
+.adm_area input[type="text"]{
+    width: 50%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    background-color: #f7ebdf;
+  }
+  .adm_area #localidad{
+    width: 50%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    background-color: #f7ebdf;
+  }
+  
+  .adm_area input[type="submit"]{
+    background-color: #aa3e51;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    text-decoration: none;
+  }
+  
+  .adm_area .tabla-areas th, .tabla-areas td {
+      padding: 10px;
+      border-bottom: 1px solid #ffff;
+  }
+  
+  .adm_area .tabla-areas .edit-input {
+      border: 1px solid #ccc;
+      padding: 5px;
+      border-radius: 3px;
+  }
+  
+  .adm_area .tabla-areas .edit-button {
+    background-color: #aa3e51;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    text-decoration: none;
+  }
+  
+  .adm_area .tabla-areas .delete-link {
+    background-color: #aa3e51;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    text-decoration: none;
+  }
+  
+
+/*Estilo específico para la página adm_composicion_modulo.php*/
+.adm_composicion_modulo th,
+.adm_composicion_modulo td {
+    padding: 8px;
+    text-align: left;
+}
+
+.adm_composicion_modulo form {
+    margin-bottom: 20px;
+}
+
+.adm_composicion_modulo label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.adm_composicion_modulo input[type="date"],
+.adm_composicion_modulo input[type="submit"],
+.adm_composicion_modulo select {
+    width: 50%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.adm_composicion_modulo input[type="submit"] {
+    background-color: #aa3e51;
+    color: white;
+    cursor: pointer;
+}
+.enlace-editar {
+    padding: 5px 10px;
+    background-color: #aa3e51;
+    color: white;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.enlace-eliminar {
+    padding: 5px 10px;
+    background-color: #aa3e51;
+    color: white;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+
+}
+.adm_composicion_modulo .tablass {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.adm_composicion_modulo .tabla {
+    border: solid 2px black;
+}
+
+.adm_composicion_modulo .tablas table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+.adm_composicion_modulo .tablas th, .adm_composicion_modulo .tablas td {
+    border: 1px solid black;
+    padding: 8px;
+}
+
+.adm_composicion_modulo .tablas th {
+    text-align: left;
+}
+
+/*Estilo específico para la página adm_fila.php*/
+.adm_fila main {
+    padding: 20px;
+}
+
+.adm_fila h1 {
+    color: #333;
+}
+
+.adm_fila form {
+    margin-bottom: 20px;
+}
+
+.adm_fila label {
+    font-weight: bold;
+}
+
+.adm_fila input[type="text"] {
+    padding: 8px;
+    margin-right: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 250px;
+}
+
+
+.adm_fila .edit-button,
+.adm_fila .boton-editar,
+.adm_fila .boton-eliminar, .adm_fila .boton-agregar {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #d9534f;
+    color: #fff;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.adm_fila .edit-button:hover,
+.adm_fila .boton-editar:hover,
+.adm_fila .boton-eliminar:hover, .adm_fila .boton-agregar {
+    background-color: #d9534f;
+}
+
+.adm_fila .delete-link {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    background-color: #d9534f;
+    display: inline-block;
+    margin-right: 5px;
+}
+
+/*Estilo específico para la página adm_modulo.php*/
+.adm-modulo main {
+    padding: 30px;
+}
+
+.adm-modulo label {
+    font-weight: bold;
+}
+
+.adm-modulo input[type="text"] {
+    padding: 8px;
+    margin-right: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 250px;
+}
+
+.adm-modulo form button[type="submit"],
+.adm-modulo .delete-link { 
+    padding: 8px 15px; /* Ajusta el tamaño de todos los botones */
+    background-color: #d9534f; 
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.adm-modulo .edit-button,
+.adm-modulo .delete-link { 
+    margin-right: 10px; /* Añade un margen entre los botones */
+}
+
+.adm-modulo .edit-button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #d9534f;
+    color: #fff;
+}
+
+.adm-modulo .delete-link {
+    text-decoration: none;
+    background-color: #d9534f;
+    font-size: 14px;
+}
+
+.adm-modulo .edit-button:hover,
+.adm-modulo .delete-link:hover { 
+    background-color: #555; /* Ajusta el color de fondo en estado hover */
+}
+/*Estilo específico para la página adm_incidencias.php*/
+
+.adm_incidencia main {
+    padding: 20px;
+}
+
+.adm_incidencia h1 {
+    color: #333;
+}
+
+.adm_incidencia form {
+    margin-bottom: 20px;
+}
+
+.adm_incidencia label {
+    font-weight: bold;
+}
+
+.adm_incidencia input[type="text"] {
+    padding: 8px;
+    margin-right: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 250px;
+}
+
+.adm_incidencia button[type="submit"] {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #333;
+    color: #fff;
+    cursor: pointer;
+}
+
+.adm_incidencia button[type="submit"]:hover {
+    background-color: #555;
+}
+
+.adm_incidencia ul {
+    list-style: none;
+    padding: 0;
+}
+
+.adm_incidencia li {
+    margin-bottom: 10px;
+}
+
+.adm_incidencia form button[type="submit"] {
+    padding: 5px 10px;
+    background-color: #d9534f;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.adm_incidencia form button[type="submit"]:hover {
+    background-color: #c9302c;
+}
+
+/*Estilo específico para la página adm_localidad*/
+
+.adm_localidad main {
+    padding: 20px;
+}
+
+.adm_localidad h1 {
+    color: #333;
+}
+
+.adm_localidad form {
+    margin-bottom: 20px;
+}
+
+.adm_localidad label {
+    font-weight: bold;
+}
+
+.adm_localidad input[type="text"] {
+    padding: 8px;
+    margin-right: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 250px;
+}
+
+.adm_localidad button[type="submit"]:hover {
+    background-color: #555;
+}
+
+.adm_localidad ul {
+    list-style: none;
+    padding: 0;
+}
+
+.adm_localidad li {
+    margin-bottom: 10px;
+}
+
+.adm_localidad form button[type="submit"],
+.adm_localidad .delete-link { /* Combina los estilos de los botones de eliminar y editar */
+    padding: 5px 10px;
+    background-color: #d9534f; /* Cambia el color de fondo a rojo */
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.adm_localidad form button[type="submit"]:hover,
+.adm_localidad .delete-link:hover { /* Ajusta el color de fondo en estado hover */
+    background-color: #c9302c;
+}
+
+.adm_localidad .edit-input {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 200px;
+}
+
+.adm_localidad .edit-button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #d9534f;
+    color: #fff;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.adm_localidad .edit-button:hover {
+    background-color: #46b8da;
+}
+
+.adm_localidad .delete-link {
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    background-color: #d9534f;
+    display: inline-block;
+    margin-right: 5px;
+}
+
+.adm_localidad .delete-link:hover {
+    color: #c9302c;
+    text-decoration: none;
+    background-color: #c9302c;
+}
+
+/*Estilo específico para la página adm_lote.php*/
+
+.adm_lote .formulario_lote {
+    margin: 0 auto;
+    border-radius: 5px;
+    box-shadow: 0 0 50px rgba(0, 0, 0, 0.1);
+    margin: 30px auto;
+    height: 30px auto;
+    padding: 8px;
+}
+
+/* Estilos específicos para la página adm_lote.php */
+.adm_lote .administracion-lote th,
+.adm_lote .administracion-lote td {
+    padding: 8px;
+    text-align: left;
+}
+
+.adm_lote .administracion-lote form {
+    margin-bottom: 20px;
+}
+
+.adm_lote .administracion-lote label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.adm_lote .administracion-lote input[type="date"],
+.adm_lote .administracion-lote input[type="submit"],
+.adm_lote .administracion-lote select {
+    width: 50%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.adm_lote input[type="submit"] {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #d9534f;
+    color: #fff;
+    cursor: pointer;
+    width: 50%;
+}
+
+.adm_lote .tablass {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.adm_lote .tabla {
+    border: solid 2px black;
+}
+
+.adm_lote .tablas table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+.adm_lote .tablas th, body.adm_lote .tablas td {
+    border: 1px solid #f1d5b2;
+    padding: 8px;
+}
+
+.adm_lote .tablas th {
+    text-align: left;
+}
+
+/* Estilos para los inputs de fecha */
+.adm_lote  input[type="date"] {
+    width: calc(50% - 22px);
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.adm_lote .editar , .eliminar{
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #d9534f;
+    color: #fff;
+    text-decoration: none;
+}
+
+.adm_lote .fecha_apertura, .fecha_cierre{
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 16px;
+    box-sizing: border-box;
+}
+
+/* Estilos Gráfica*/
+
+#lote-container {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+
+
+#lote-container label {
+    margin-right: 10px;
+}
+
+
+select#id_lote {
+    padding: 5px;
+    margin-right: 10px; 
+}
+
+
+button#download-pdf {
+    padding: 10px 20px;
+    background-color: #acaf1a;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 4%;
+    margin-right: 4%;
+
+}
+
+button#download-pdf:hover {
+    opacity: 0.9; 
+}
+
+
+
+@media (max-width: 768px) {
+    #lote-container {
+        flex-direction: column; 
+        align-items: flex-start;
+    }
+
+    select#id_lote {
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+
+    .botonusuario {
+        float: none;
+        display: block; 
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+/*Estilo específico para la página adm_incidencias*/
+
+/*Estilo específico para la página adm_incidencias*/

@@ -1,0 +1,17 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+*.tmp
+~$*
+
+# Environment / secrets
+.env
+*.local
+
+# Runtime uploads/logs
+uploads/
+logs/
+
+# Dependencies/cache
+vendor/
+node_modules/

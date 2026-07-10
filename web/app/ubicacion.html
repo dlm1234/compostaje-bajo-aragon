@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mapa de Compostaje de Bajo Aragón</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<header>
+    <img src="imagenes/logo.png" alt="logo comarca bajo aragón" id="logocomarca">
+    <img src="imagenes/logo-compost.png" alt="logo presume de compost" id="logocompost">
+</header>
+<div class="botones">
+    <a href="opciones.php" onclick="history.go()" class="botonatras"> <img src="imagenes/casita.png" alt="volver al inicio" width="20" height="20"></a>
+      <a href="cerrar_sesion.php" class="botonusuario">Cerrar Sesión</a>
+    </div>
+<body class="ubicacion">
+    <select id="selectorPueblo">
+        <option value="todos">Todos</option>
+        <option value="Aguaviva">Aguaviva</option>
+        <option value="Alcañiz">Alcañiz</option>
+        <option value="Alcorisa">Alcorisa</option>
+        <option value="Mas de las Matas">Mas de las Matas</option>
+        <option value="Torrecilla de Alcañiz">Torrecilla de Alcañiz</option>
+        <option value="Valdealgorfa">Valdealgorfa</option>
+        <option value="La Ginebrosa">La Ginebrosa</option>
+        <option value="La Cañada de Verich">La Cañada de Verich</option>
+        <option value="Foz Calanda">Foz Calanda</option>
+    </select>
+<div id="map"></div>
+
+<script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    var map = L.map('map').setView([40.403528, -1.506528], 10);
+
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        maxZoom: 19,
+    }).addTo(map);
+
+    var iconoPersonalizado = L.icon({
+        iconUrl: 'imagenes/ubicacion_compostera.png', 
+        iconSize: [106, 106], 
+        iconAnchor: [70, 106], 
+        popupAnchor: [0, -106] 
+
+    });
+    var iconoplimpio= L.icon({
+            iconUrl: 'imagenes/ubicacion_plimpio.png', 
+            iconSize: [106, 106], 
+            iconAnchor: [70, 106],
+            popupAnchor: [0, -106] 
+        });
+        var iconodepuradora= L.icon({
+            iconUrl: 'imagenes/ubicacion_depuradora.png', 
+            iconSize: [106, 106], 
+            iconAnchor: [70, 106], 
+            popupAnchor: [0, -106] 
+        });
+        var iconodepuradora= L.icon({
+            iconUrl: 'imagenes/ubicacion_depuradora.png', 
+            iconSize: [106, 106], 
+            iconAnchor: [70, 106], 
+            popupAnchor: [0, -106] 
+        });
+        var iconodepuradora= L.icon({
+            iconUrl: 'imagenes/ubicacion_depuradora.png',
+            iconSize: [106, 106], 
+            iconAnchor: [70, 106], 
+            popupAnchor: [0, -106] 
+        });
+
+    var areasDeCompostaje = [
+        { pueblo: "Aguaviva", nombre: "Depósito Aguaviva", lat: 40.82163540020162, lng: -0.19764119251814094, codigo: "AG5A3M.Depósito" },
+        { pueblo: "Aguaviva", nombre: "Las Escuelas Aguaviva", lat: 40.8244258666783, lng: -0.1980944092751586, codigo: "AG5A3M.Escuelas" },
+        { pueblo: "Aguaviva", nombre: "Las Fuentes Aguaviva", lat: 40.82421109688837, lng: -0.19323542069096375, codigo: "AG5A3M.Fuentes" },
+        { pueblo: "Aguaviva", nombre: "Polideportivo Aguaviva", lat: 40.820054515891094, lng: -0.20157450510273572, codigo: "AG5A3M.Polideportivo" },
+        { pueblo: "Aguaviva", nombre: "Tanatorio Aguaviva", lat: 40.82289113170963, lng: -0.1997258739512829, codigo: "AG5A3M.Tanatorio" },
+        { pueblo: "Alcorisa", nombre: "El Parque Alcorisa", lat: 40.893348494076456, lng: -0.38253086604064324, codigo: "AL3A6M.ElParque" },
+        { pueblo: "Alcorisa", nombre: "El Canal Alcorisa", lat: 40.894221903407654, lng: -0.380820569337412, codigo: "AL3A6M.Canal" },
+        { pueblo: "Alcorisa", nombre: "Atadi Alcorisa", lat: 40.896692799992664, lng: -0.38361507857387034, codigo: "AL3A6M.ATADI" },
+        { pueblo: "Alcorisa", nombre: "El Parque Alcorisa", lat: 40.893348494076456, lng: -0.38253086604064324, codigo: "AL3A6M.ElParque" },
+        { pueblo: "Alcorisa", nombre: "El Canal Alcorisa", lat: 40.894221903407654, lng: -0.380820569337412, codigo: "AL3A6M.Canal" },
+        { pueblo: "Alcorisa", nombre: "Atadi Alcorisa", lat: 40.896692799992664, lng: -0.38361507857387034, codigo: "AL3A6M.ATADI" },
+        { pueblo: "Mas de las Matas", nombre: "El Portillo Mas de las Matas", lat: 40.834763956305764, lng: -0.2404999077552912, codigo: "MM3A6M.ElPortillo" },
+        { pueblo: "Mas de las Matas", nombre: "Las Valles Mas de las Matas", lat: 40.8335904327042, lng: -0.24538912860128423, codigo: "MM3A6M.LasValles" },
+        { pueblo: "Mas de las Matas", nombre: "La Residencia Mas de las Matas", lat: 40.83033700745675, lng: -0.24452767858195376, codigo: "MM3A6M.Residencia" },
+        { pueblo: "Torrecilla de Alcañiz", nombre: "Centro de día Torrecilla de Alcañiz", lat: 40.9612216896678, lng: -0.08761241429722347, codigo: "TA2A3M.CentroDia" },
+        { pueblo: "Torrecilla de Alcañiz", nombre: "Gasolinera Torrecilla de Alcañiz", lat: 40.96433971440712, lng: -0.09163141816624056, codigo: "TA2A3M.Gasolinera" },
+        { pueblo: "Valdealgorfa", nombre: "Tanatorio Valdealgorfa", lat: 40.991219878377905, lng: -0.03450664457798051, codigo: "VA1A6M.Tanatorio" },
+        { pueblo: "La Ginebrosa", nombre: "La Ginebrosa Eras Altas", lat: 40.87118773699758, lng: -0.13544230871278973, codigo: "LG1A6M Eras Altas" },
+        { pueblo: "La Cañada de Verich", nombre: "La Cañada de Verich Poligono", lat: 40.86636279998613, lng: -0.09950652922942341, codigo: "LCV1A3M Poligono" },
+        { pueblo: "Foz Calanda", nombre: "Foz Calanda", lat: 40.921548171455385, lng: -0.26546776421564594, codigo: "FC1A6M Foz Calanda" },
+        
+    ];
+
+    function actualizarMarcadores(puebloSeleccionado) {
+                map.eachLayer(function(layer) {
+                    if (layer instanceof L.Marker) {
+                        map.removeLayer(layer);
+                    }
+                });
+
+                var areasFiltradas = areasDeCompostaje.filter(function(area) {
+                    return puebloSeleccionado === 'todos' || area.pueblo === puebloSeleccionado;
+                });
+
+                areasFiltradas.forEach(function(area) {
+                    L.marker([area.lat, area.lng], {icon: iconoPersonalizado}).addTo(map)
+                        .bindPopup("<b>" + area.nombre + "</b><br>Código: " + area.codigo);
+                });
+
+                if (puebloSeleccionado === 'Alcañiz'|| puebloSeleccionado === 'todos') {
+                    L.marker([41.036684080626856, -0.11621140943205885], {icon: iconoplimpio}).addTo(map)
+                        .bindPopup("<b>Alcañiz</b><br>Código: punto limpio Alcañiz");
+                }
+            
+            if (puebloSeleccionado === 'Alcañiz'|| puebloSeleccionado === 'todos') {
+                    L.marker([41.047680318412795, -0.11966244729265012], {icon: iconodepuradora}).addTo(map)
+                        .bindPopup("<b>Alcañiz</b><br>Código: Depuradora Alcañiz");
+                }
+                if (puebloSeleccionado === 'Alcorisa'|| puebloSeleccionado === 'todos') {
+                    L.marker([40.90686275275134, -0.36769423060737716], {icon: iconodepuradora}).addTo(map)
+                        .bindPopup("<b>Alcorisa</b><br>Código: Depuradora de Alcorisa");
+                }
+                if (puebloSeleccionado === 'Mas de las Matas'|| puebloSeleccionado === 'todos') {
+                    L.marker([40.841063310065906, -0.23797478177331577], {icon: iconodepuradora}).addTo(map)
+                        .bindPopup("<b>Mas de las Matas</b><br>Código: Depuradora del Mas de las Matas");
+                }
+            }
+
+            document.getElementById('selectorPueblo').addEventListener('change', function() {
+                actualizarMarcadores(this.value);
+            });
+
+            actualizarMarcadores('todos');
+        });
+</script>
+
+</body>
+</html>
